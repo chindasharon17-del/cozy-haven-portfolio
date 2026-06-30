@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sharon Chinda | Founder of Cozy Haven</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#faf8f5;
+    color:#333;
+    line-height:1.7;
+}
+
+header{
+    background:linear-gradient(135deg,#4B2E2A,#A67B5B);
+    color:white;
+    padding:80px 10%;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav li{
+    margin-left:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    margin-top:70px;
+    max-width:650px;
+}
+
+.hero h1{
+    font-size:55px;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    background:white;
+    color:#4B2E2A;
+    padding:14px 28px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    font-size:36px;
+    margin-bottom:30px;
+    color:#4B2E2A;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    text-align:center;
+}
+
+footer{
+    background:#4B2E2A;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+@media(max-width:768px){
+
+.about{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+nav{
+flex-direction:column;
+}
+
+nav ul{
+margin-top:20px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">Cozy Haven</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<div class="hero">
+
+<h1>Hi, I'm Sharon Chinda.</h1>
+
+<p>
+Founder of <strong>Cozy Haven</strong>, a premium home textile brand creating elegant bedsheets and pillows that transform houses into cozy homes.
+</p>
+
+<a href="#about" class="btn">Discover More</a>
+
+</div>
+
+</header>
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="about">
+
+<div class="card">
+
+<h3>Who I Am</h3>
+
+<p>
+
+I am Sharon Chinda, founder of Cozy Haven.
+
+I specialize in designing beautiful bedding collections that combine comfort, luxury, and timeless elegance.
+
+I am passionate about helping people create warm, stylish living spaces through quality home essentials.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Education & Career</h3>
+
+<p>
+
+I hold a Bachelor's degree in Sociology from the University of Port Harcourt.
+
+Beyond entrepreneurship, I work as a young Brand Strategist, helping businesses build memorable brands, connect with customers, and grow with purpose.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="section-title">What I Do</h2>
+
+<div class="skills">
+
+<div class="skill">
+
+<h3>Luxury Bedsheets</h3>
+
+<p>Premium bedding collections crafted for comfort and elegance.</p>
+
+</div>
+
+<div class="skill">
+
+<h3>Luxury Pillows</h3>
+
+<p>Beautiful decorative and functional pillows for modern homes.</p>
+
+</div>
+
+<div class="skill">
+
+<h3>Brand Strategy</h3>
+
+<p>Helping businesses define their identity and stand out.</p>
+
+</div>
+
+<div class="skill">
+
+<h3>Creative Direction</h3>
+
+<p>Building brands through storytelling, design, and strategy.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Let's Connect</h2>
+
+<div class="card">
+
+<p>
+
+Whether you're looking for luxury bedding, creative collaboration, or strategic branding, I'd love to hear from you.
+
+</p>
+
+<br>
+
+<p>Email: your@email.com</p>
+
+<p>Instagram: @cozyhaven</p>
+
+<p>LinkedIn: Sharon Chinda</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>Sharon Chinda</h3>
+
+<p>Founder • Cozy Haven • Brand Strategist</p>
+
+<p>© 2026 All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
